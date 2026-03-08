@@ -1,0 +1,148 @@
+body{
+background:linear-gradient(180deg,#0a0f1f,#121933);
+color:white;
+font-family:Arial,sans-serif;
+margin:0;
+padding:0;
+}
+
+.app{
+max-width:900px;
+margin:0 auto;
+padding:20px;
+text-align:center;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+background:#151d3a;
+padding:15px 20px;
+border-radius:16px;
+box-shadow:0 0 20px rgba(0,0,0,0.25);
+}
+
+.title{
+font-size:28px;
+font-weight:bold;
+color:#ffd54a;
+}
+
+.balance{
+font-size:20px;
+background:#0f1429;
+padding:10px 16px;
+border-radius:12px;
+border:1px solid rgba(255,255,255,0.08);
+}
+
+.slot{
+background:#151d3a;
+padding:20px;
+border-radius:20px;
+box-shadow:0 0 30px rgba(0,0,0,0.3);
+}
+
+.reels{
+display:flex;
+justify-content:center;
+gap:12px;
+margin-bottom:20px;
+}
+
+.reel{
+width:90px;
+height:90px;
+background:linear-gradient(180deg,#202b54,#131a34);
+border-radius:14px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:42px;
+box-shadow:inset 0 0 8px rgba(255,255,255,0.08), 0 6px 12px rgba(0,0,0,0.25);
+transition:transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reel.hit{
+transform:scale(1.08);
+box-shadow:0 0 18px rgba(80,255,170,0.65);
+}
+
+.controls{
+margin-top:20px;
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:16px;
+}
+
+.bets{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.bet-btn{
+background:#1f294e;
+color:white;
+border:none;
+padding:12px 18px;
+border-radius:12px;
+font-size:16px;
+cursor:pointer;
+transition:all 0.2s ease;
+}
+
+.bet-btn:hover{
+background:#2c396d;
+}
+
+.bet-btn.active{
+background:linear-gradient(180deg,#ffd95d,#d7a916);
+color:#1a1200;
+font-weight:bold;
+}
+
+#spinBtn{
+padding:16px 50px;
+font-size:24px;
+font-weight:bold;
+background:linear-gradient(180deg,#3cf1a5,#14b16f);
+color:#04140d;
+border:none;
+border-radius:14px;
+cursor:pointer;
+box-shadow:0 8px 18px rgba(20,177,111,0.35);
+transition:transform 0.15s ease;
+}
+
+#spinBtn:hover{
+transform:scale(1.04);
+}
+
+.result{
+margin-top:22px;
+font-size:22px;
+font-weight:bold;
+color:#ffd54a;
+min-height:30px;
+}
+
+@media (max-width:700px){
+.header{
+flex-direction:column;
+gap:10px;
+}
+.reel{
+width:70px;
+height:70px;
+font-size:32px;
+}
+#spinBtn{
+font-size:20px;
+padding:14px 36px;
+}
+}

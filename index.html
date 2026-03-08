@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Diamond Slots</title>
+
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="header">
+
+<div class="title">
+💎 Diamond Slots
+</div>
+
+<div class="balance">
+Баланс:
+<span id="balance">0.00</span>
+</div>
+
+</div>
+
+
+<div class="slot">
+
+<div class="reels">
+
+<div class="reel" id="reel0"></div>
+<div class="reel" id="reel1"></div>
+<div class="reel" id="reel2"></div>
+<div class="reel" id="reel3"></div>
+<div class="reel" id="reel4"></div>
+
+</div>
+
+</div>
+
+
+<div class="controls">
+
+<div class="bets">
+
+<button class="bet-btn" data-bet="0.25">0.25</button>
+<button class="bet-btn" data-bet="0.5">0.5</button>
+<button class="bet-btn active" data-bet="1">1</button>
+<button class="bet-btn" data-bet="2">2</button>
+<button class="bet-btn" data-bet="5">5</button>
+
+</div>
+
+<button id="spinBtn">
+SPIN
+</button>
+
+</div>
+
+
+<div class="result" id="result">
+Готово
+</div>
+
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
